@@ -7,17 +7,14 @@
 한 옥타브 내의 음계를 모두 설정할 수 없기 때문에 라즈베리파이를 채택.
  
 
-
-
-```import RPi.GPIO as GPIO
+## 핀마다 해당 부저와 음 설정해주기 (GUD 핀을 제외하며 GPIO에만 사용해야하며 27, 28번은 특수핀이므로 사용x)
+```
+import RPi.GPIO as GPIO
 import time
 GPIO.setwarnings(False)
 GPIO.setmode(GPIO.BCM)
-```
 
-
-## 핀마다 해당 부저와 음 설정해주기 (GUD 핀을 제외하며 GPIO에만 사용해야하며 27, 28번은 특수핀이므로 사용x)
-```buzzer = 37
+buzzer = 37
 do = 36
 dosharp = 35
 re = 33
