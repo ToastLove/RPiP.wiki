@@ -1,4 +1,6 @@
 # 피에조 부저 + 라즈베리파이를 활용한 피아노 만들기
+
+
 ```import RPi.GPIO as GPIO
 import time
 GPIO.setwarnings(False)
