@@ -18,7 +18,8 @@ import time
 GPIO.setwarnings(False)
 GPIO.setmode(GPIO.BCM)
 
-buzzer = 37
+buzzer = 37 // 부저 핀 설정
+
 do = 36
 dosharp = 35
 re = 33
